@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+class Person{
+    public:
+    int runs = 0;
+    Person(int runs){
+        this->runs  =runs;
+        cout << runs;
+        cout << endl;
+    }
+};
+class Batsman : public  Person{
+    public:
+    Batsman(int runs , int age) : Person(runs){
+        cout << age;
+    }
+};
+int main(){
+  Batsman b1(8789,18);   
+}
