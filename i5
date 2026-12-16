@@ -1,0 +1,26 @@
+#include <iostream>
+using namespace std;
+class batting{
+    public:
+    batting (int runs){
+        cout << runs;
+    }
+};
+class bowling{
+      public:
+    bowling(int wickets){
+        cout << endl;
+        cout << wickets;
+    }
+};
+
+class Allrounder : public batting , public bowling{
+    public:
+    Allrounder(int runs , int wickets) : batting(runs) ,bowling(wickets) {
+        cout << "Allrounder registration done";
+    }
+};
+
+int main(){
+  Allrounder b1(10000,32);
+}
